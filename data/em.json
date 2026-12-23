@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-22 14:59",
+ "updated_et": "2026-12-22 19:40",
  "base_friday": "2026-12-18",
  "fridays": [
   "2026-12-18",
@@ -46,11 +46,11 @@
  "rows": {
   "^SPX": {
    "company": "S&P 500 Index",
-   "em": 55.854,
-   "iv": 0.1032,
+   "em": 0.191,
+   "iv": 0.0005,
    "expiry": "2026-12-24",
-   "atm_strike": 7310.0,
-   "current_price": 7308.45,
+   "atm_strike": 7320.0,
+   "current_price": 7318.07,
    "mmm": 0,
    "earnings_date": null,
    "fridays": {
@@ -71,11 +71,11 @@
   },
   "SPY": {
    "company": "SPDR S&P 500 ETF",
-   "em": 5.779,
-   "iv": 0.1073,
+   "em": 4.753,
+   "iv": 0.1246,
    "expiry": "2026-12-24",
-   "atm_strike": 727.0,
-   "current_price": 727.27,
+   "atm_strike": 729.0,
+   "current_price": 728.7,
    "mmm": 0,
    "earnings_date": null,
    "fridays": {
@@ -96,11 +96,11 @@
   },
   "QQQ": {
    "company": "Invesco QQQ Trust",
-   "em": 8.308,
-   "iv": 0.1682,
+   "em": 7.027,
+   "iv": 0.2006,
    "expiry": "2026-12-24",
-   "atm_strike": 667.0,
-   "current_price": 667.22,
+   "atm_strike": 669.0,
+   "current_price": 669.19,
    "mmm": 0,
    "earnings_date": null,
    "fridays": {
@@ -159,11 +159,11 @@
   },
   "TSLA": {
    "company": "Tesla, Inc.",
-   "em": 9.49,
-   "iv": 0.3272,
+   "em": 8.368,
+   "iv": 0.4077,
    "expiry": "2026-12-24",
    "atm_strike": 392.5,
-   "current_price": 391.789,
+   "current_price": 392.16,
    "mmm": 0,
    "earnings_date": null,
    "fridays": {
@@ -184,11 +184,11 @@
   },
   "NVDA": {
    "company": "NVIDIA Corporation",
-   "em": 4.074,
-   "iv": 0.4074,
+   "em": 3.402,
+   "iv": 0.4817,
    "expiry": "2026-12-24",
    "atm_strike": 135.0,
-   "current_price": 135.115,
+   "current_price": 134.93,
    "mmm": 0,
    "earnings_date": null,
    "fridays": {
@@ -209,11 +209,11 @@
   },
   "BMNR": {
    "company": "Bitmine Immersion Technologies, Inc.",
-   "em": 0.658,
-   "iv": 0.7207,
+   "em": 0.674,
+   "iv": 1.0117,
    "expiry": "2026-12-24",
    "atm_strike": 12.5,
-   "current_price": 12.33,
+   "current_price": 12.73,
    "mmm": 0,
    "earnings_date": null,
    "fridays": {
@@ -234,11 +234,11 @@
   },
   "BULL": {
    "company": "Webull Corporation",
-   "em": 0.159,
-   "iv": 0.543,
+   "em": 0.136,
+   "iv": 0.6563,
    "expiry": "2026-12-24",
    "atm_strike": 4.0,
-   "current_price": 3.955,
+   "current_price": 3.95,
    "mmm": 0,
    "earnings_date": null,
    "fridays": {
@@ -259,11 +259,11 @@
   },
   "CNC": {
    "company": "Centene Corporation",
-   "em": 2.551,
-   "iv": 0.54,
+   "em": 1.87,
+   "iv": 0.5601,
    "expiry": "2026-12-24",
    "atm_strike": 64.0,
-   "current_price": 63.805,
+   "current_price": 63.8,
    "mmm": 0,
    "earnings_date": null,
    "fridays": {
@@ -284,11 +284,11 @@
   },
   "NVO": {
    "company": "Novo Nordisk A/S",
-   "em": 0.746,
-   "iv": 0.2593,
+   "em": 0.887,
+   "iv": 0.437,
    "expiry": "2026-12-24",
    "atm_strike": 39.0,
-   "current_price": 38.86,
+   "current_price": 38.77,
    "mmm": 0,
    "earnings_date": null,
    "fridays": {
@@ -309,11 +309,11 @@
   },
   "SG": {
    "company": "Sweetgreen, Inc.",
-   "em": 0.536,
-   "iv": 0.5781,
+   "em": 0.525,
+   "iv": 0.793,
    "expiry": "2026-12-24",
    "atm_strike": 12.5,
-   "current_price": 12.535,
+   "current_price": 12.64,
    "mmm": 0,
    "earnings_date": null,
    "fridays": {
@@ -334,11 +334,11 @@
   },
   "ZETA": {
    "company": "Zeta Global Holdings Corp.",
-   "em": 1.497,
-   "iv": 0.5293,
+   "em": 1.404,
+   "iv": 0.7051,
    "expiry": "2026-12-24",
    "atm_strike": 38.0,
-   "current_price": 38.22,
+   "current_price": 38.05,
    "mmm": 0,
    "earnings_date": null,
    "fridays": {
@@ -359,11 +359,11 @@
   },
   "PLTR": {
    "company": "Palantir Technologies Inc.",
-   "em": 5.643,
-   "iv": 0.3734,
+   "em": 4.881,
+   "iv": 0.4533,
    "expiry": "2026-12-24",
    "atm_strike": 205.0,
-   "current_price": 204.14,
+   "current_price": 205.75,
    "mmm": 0,
    "earnings_date": null,
    "fridays": {
@@ -384,11 +384,11 @@
   },
   "SOFI": {
    "company": "SoFi Technologies, Inc.",
-   "em": 0.4,
-   "iv": 0.416,
+   "em": 0.337,
+   "iv": 0.4961,
    "expiry": "2026-12-24",
    "atm_strike": 13.0,
-   "current_price": 12.975,
+   "current_price": 12.98,
    "mmm": 0,
    "earnings_date": null,
    "fridays": {
@@ -409,11 +409,11 @@
   },
   "RKLB": {
    "company": "Rocket Lab Corporation",
-   "em": 2.723,
-   "iv": 0.6489,
+   "em": 2.362,
+   "iv": 0.8022,
    "expiry": "2026-12-24",
-   "atm_strike": 57.0,
-   "current_price": 56.69,
+   "atm_strike": 56.0,
+   "current_price": 56.24,
    "mmm": 0,
    "earnings_date": null,
    "fridays": {
@@ -434,11 +434,11 @@
   },
   "HOOD": {
    "company": "Robinhood Markets, Inc.",
-   "em": 2.852,
-   "iv": 0.5166,
+   "em": 2.647,
+   "iv": 0.6714,
    "expiry": "2026-12-24",
    "atm_strike": 75.0,
-   "current_price": 74.57,
+   "current_price": 75.31,
    "mmm": 0,
    "earnings_date": null,
    "fridays": {
@@ -459,11 +459,11 @@
   },
   "USAR": {
    "company": "USA Rare Earth, Inc.",
-   "em": 0.521,
-   "iv": 1.2578,
+   "em": 0.379,
+   "iv": 1.2969,
    "expiry": "2026-12-24",
    "atm_strike": 5.5,
-   "current_price": 5.6,
+   "current_price": 5.58,
    "mmm": 0,
    "earnings_date": null,
    "fridays": {
@@ -484,11 +484,11 @@
   },
   "PL": {
    "company": "Planet Labs PBC",
-   "em": 0.641,
-   "iv": 0.6543,
+   "em": 0.488,
+   "iv": 0.7148,
    "expiry": "2026-12-24",
    "atm_strike": 13.0,
-   "current_price": 13.235,
+   "current_price": 13.04,
    "mmm": 0,
    "earnings_date": null,
    "fridays": {
@@ -509,11 +509,11 @@
   },
   "INTC": {
    "company": "Intel Corporation",
-   "em": 2.296,
-   "iv": 0.5474,
+   "em": 1.91,
+   "iv": 0.6416,
    "expiry": "2026-12-24",
    "atm_strike": 57.0,
-   "current_price": 56.66,
+   "current_price": 56.87,
    "mmm": 0,
    "earnings_date": null,
    "fridays": {
@@ -534,11 +534,11 @@
   },
   "TECK": {
    "company": "Teck Resources Limited",
-   "em": 2.925,
-   "iv": 0.8369,
+   "em": 2.861,
+   "iv": 1.1572,
    "expiry": "2026-12-24",
    "atm_strike": 50.0,
-   "current_price": 47.22,
+   "current_price": 47.24,
    "mmm": 0,
    "earnings_date": null,
    "fridays": {
@@ -559,11 +559,11 @@
   },
   "MP": {
    "company": "MP Materials Corp.",
-   "em": 2.793,
-   "iv": 0.9087,
+   "em": 2.062,
+   "iv": 0.9648,
    "expiry": "2026-12-24",
-   "atm_strike": 41.5,
-   "current_price": 41.521,
+   "atm_strike": 41.0,
+   "current_price": 40.83,
    "mmm": 0,
    "earnings_date": null,
    "fridays": {
@@ -584,11 +584,11 @@
   },
   "LULU": {
    "company": "lululemon athletica inc.",
-   "em": 2.467,
-   "iv": 0.3662,
+   "em": 2.407,
+   "iv": 0.5015,
    "expiry": "2026-12-24",
-   "atm_strike": 91.0,
-   "current_price": 91.0,
+   "atm_strike": 92.0,
+   "current_price": 91.71,
    "mmm": 0,
    "earnings_date": null,
    "fridays": {
@@ -609,11 +609,11 @@
   },
   "JOBY": {
    "company": "Joby Aviation, Inc.",
-   "em": 0.18,
-   "iv": 0.6719,
+   "em": 0.137,
+   "iv": 0.7344,
    "expiry": "2026-12-24",
    "atm_strike": 3.5,
-   "current_price": 3.62,
+   "current_price": 3.57,
    "mmm": 0,
    "earnings_date": null,
    "fridays": {
@@ -634,11 +634,11 @@
   },
   "ACHR": {
    "company": "Archer Aviation Inc.",
-   "em": 0.154,
-   "iv": 0.7109,
+   "em": 0.142,
+   "iv": 0.9375,
    "expiry": "2026-12-24",
    "atm_strike": 3.0,
-   "current_price": 2.935,
+   "current_price": 2.89,
    "mmm": 0,
    "earnings_date": null,
    "fridays": {
